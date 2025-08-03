@@ -1,0 +1,28 @@
+ nodejs we have to. handle url,get/post,path seperately so use express
+ basicakly express will do myhandler function for me
+ install express -> npm i express znd require it in file
+
+ express mein everything is builtin
+app.METHOD(PATH,HANLDER)
+
+ express is justa framewwork internally https hi use hota h
+
+ understanding versioning 
+ like 4.18.2
+ 1st part(4)->major release /breaking updtae (existing application may not work )-> dont do
+ 2nnd part(18)-> this is a recommended bug/security fix ->must do
+ 3rd part(2)->minor fixes (optional update) ->choice may or maynot do
+ ^ -> maerns 4 ko chnage nhi krna bbaaki kuch bhi karo -> due to this 18 and  2 khud update hote rahenge
+ ~ -> maens only 2 can be chnaged
+ we can also use opartoers ang give range
+
+
+ req is send by client to server it checks in databse and sends back response
+ response may be html,text,image,json
+ json is key-value (Raw data basically)
+ client may be mobile,browser
+ if client is mibile -> then json is best -> which is to be rendered on client side
+ if cient is browser -> then xml is best
+as server apne accornding response ka format decide kr rha h -> it is SSR (server side rendering)
+
+Restful api says follow ckient-server rchitecture

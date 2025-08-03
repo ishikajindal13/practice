@@ -1,0 +1,9 @@
+middlewares 
+routes
+models -> databse models
+connection.js -> to connect mongoDB
+index.js-> main file
+controllers -> functions which are attached to routes 
+
+pehle models bana lo
+then routescontrollers

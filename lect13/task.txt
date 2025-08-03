@@ -1,0 +1,13 @@
+we rae designing a arestapi where we r supposting json 
+GET /users -> list all users in html format
+GET/api/users-> list all users JSON 
+GET/api/users/1 -> get user with ID 1
+
+POST/api/user -> creates a new user
+PATCH/api/user/1 -. edit user with ID 1
+DELETE/api/user/1 -> delete user with id 1
+
+fake data ->mockaroo.com
+
+
+use postman for it

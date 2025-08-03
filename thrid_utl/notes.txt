@@ -1,0 +1,38 @@
+URL- uniforn resource locator
+
+
+ws- web socket- a protocol
+hhtps;//qwrerty/ 
+----   ------  -
+  |.      |.   |
+  1.       2   3
+1. hypertext transfer protocol 
+prtocaol tells how to communicate 
+httsp;- SSl certificate(secure)
+
+2. domain -
+userfriendly name of IP address of my server
+b/e we cannot rememeber ip address of any serveer
+
+3. path
+root page / home page
+II) their may be nested paths
+III) query parameters which are passed as info in URL followed by ? after path.   eg --> https://qwert/path?param1=2&param2=9
+
+to access this we require an external package which will access this params. -> npm i url
+
+lecture 9
+http get -> to get sometnimg from server(browser is always get request by default)
+server get req se data read krta h from database and returns it
+
+http post -> you send some data to server and mutate it (eg - using submit in form) -> new creation
+
+http put -> uplaoding a file/image on server
+http patch -> databse pr already entry -> to make changes
+http delte-> delete some data (suppose ur account)
+
+add url.method on log
+
+
+
+in

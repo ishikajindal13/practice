@@ -1,0 +1,20 @@
+mongoBD
+-No SQL
+-support aggregation properties
+-works on BSON format
+-Best for Node applications
+
+It has collections which has documents 
+
+install mongoose
+mongoos has a schema
+  chema has models
+  using these modls we can use CRUD operations
+
+  terminal
+  -mongosh
+  -show dbs
+  use --
+  show collections
+  db.column.find() - db.users.find({})
+  db.column.insert()

@@ -1,0 +1,36 @@
+
+postman ois tool for testing apis
+we can send data from postman as well
+i want to send some data -> i will gegt properties coming
+select post -> body ->www-form-encoded ->add key and features their (ON POSTMAN)
+
+just by accessing body wont work (undefined) b/e express dont know what type of data it is so we will be adding a middleware (ON VS Code)
+doing this i will get all data in const=body 
+using this data i can this data in mockdata wali file -> do it using fs
+
+
+MIDDLE WARe
+it has option to keep commnad to it , send to next middleware/route , send it back to req 
+res.end(). -> returns to req
+next() -> send to next middleware/route
+
+we can modify the predefined value like i hav done in userName in middle wares and hence modified values will be passes
+
+if i want to tarck kab and konsi req aai thi then i will add it to a file(log.txt) using fs
+
+
+
+HHTP HEADERS
+when we send a mail(postmail) to another person hm envelop pr info likte h and and data
+this info is called headers and data is data
+HTTPS HEADERSa is part of API request and respone b/e it represents metadata(data about data) associtaed with api req and res
+their are. 2type of headers 
+res headers -> i am sending as res.send in get route
+req headers -> i am sending from postman.  its good practice to write X-name to set it as custom header
+
+
+HTTPS STSTUS CODE -> mdn documentation
+404-not found
+this is implemented in post route -> this can be cross checked in postman
+check post for 400 request if some data is missing and crross check by postman
+404-check get route and cross check with postman
