@@ -43,7 +43,7 @@ app.get("/users",(req,res)=>{
 app.get('/api/users',(req,res)=>{
     // console.log(req.userName);
     console.log(req.headers); // reading req haeders coming from postman
-    res.setHeader("myName","ishika"); // assigning res hedaers
+    res.setHeader("x-myName","ishika"); // assigning res hedaers // always add x if we make custom headers
     res.json(users);
 })
 

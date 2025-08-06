@@ -3,7 +3,7 @@ const app=express();
 const urlroute=require("./routes/url.js");
 const {mongoDBconnect}=require("./connection");
 const url=require("./models/user");
-const staticrouter=require("./routes/staticRouter.js")
+const staticrouter=require("./routes/staticRouter.js") // all frontend things are named as static 
 // const { findByIdAndUpdate } = require('./models/user.js');
 
 const path=require('path');
@@ -18,7 +18,7 @@ app.use(express.urlencoded({extended:false})); // form ka dat ais supported
 // // this is adding frontend wla aprt
 // app.get("/test",async(req,res)=>{
 //     const allurls=await url.find({});
-//     return res.render('home'1,{
+//     return res.render('home',{
 //         urls:allurls,
 //     });
 // })
@@ -47,6 +47,12 @@ const entry=await url.findOneAndUpdate({
     visithistory:{timestamp:Date.now()},
 }})
 res.redirect(entry.redirecturl);
+})
+
+app.delete("/url/:shortid",async(req,res)=>{
+    const shortid=req.params.shortid;
+   await url.findOneAndDelete(shortid);
+   return res.json({status:"successful deleted"});
 })
 app.get("/analytics/:shortid",urlroute);
 const PORT=8001;

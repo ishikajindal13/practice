@@ -15,10 +15,10 @@ const myurl=url.parse(req.url,true);
           res.end("Hello from Server again");break;
           case '/about':
             const username=myurl.query.name;
-            res.end(` Hi ${username}`);break;
+            res.end(` Hi ${username}`);break;   // http://localhost:8000/about?name=ishiks
             case '/search':
                 const search=myurl.query.search_query;
-                res.end("here. are results for"+search);break;
+                res.end("here. are results for"+search);break; // http://localhost:8000/search?search_query=ticktac+toe+tt
             default:
                 res.end("404 nott found");
         }

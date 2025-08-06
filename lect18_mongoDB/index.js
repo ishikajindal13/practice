@@ -35,7 +35,7 @@ const userSchema= new mongoose.Schema({
     gender:{
         type:String
     }
-},{timestamps:true})
+},{timestamps:true})// this timestamp gives createdat and updatedat in mongodb data
 
 // MODEL 
 
@@ -56,7 +56,7 @@ app.get("/users",async(req,res)=>{
     const alldbUsers=await User.find({})
     const html=`
     <ul>
-    ${alldbUsers.map(user=>`<li>${user.first_name} </l1>`).join("")}
+    ${alldbUsers.map(user=>`<li>${user.first_name} -${user.email}</l1>`).join("")}
     </ul> `
     res.send(html);
 })

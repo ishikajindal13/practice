@@ -1,4 +1,4 @@
-we rae designing a arestapi where we r supposting json 
+we rae designing a a restapi where we r supposting json 
 GET /users -> list all users in html format
 GET/api/users-> list all users JSON 
 GET/api/users/1 -> get user with ID 1

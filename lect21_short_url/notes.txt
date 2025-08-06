@@ -1,0 +1,12 @@
+Frontend 
+server side rendering -> ssr (html page is rendered by server)
+
+
+databaes
+
+- mongosh
+-show dbs 
+-use dbs_name
+-show collections
+-db.collections_name.find({}).  --- finding any 1 url
+-db.urls.deleteMany({}) --- deleeting all urls 

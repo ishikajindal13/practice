@@ -7,7 +7,7 @@ app.get('/',(req,res)=>{
 })
 
 app.get('/about',(req,res)=>{
-    res.end("hello from about hey "+ req.query.name);
+    res.end("hello from about hey "+ req.query.name);     // http://localhost:8000/about?name=ishiks
 })
 // function myhandler(req,res){
 //     if(req.url==="/favicon.ico")return res.end();
